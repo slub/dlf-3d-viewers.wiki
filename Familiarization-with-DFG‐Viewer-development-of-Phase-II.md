@@ -4,12 +4,6 @@
 * DDEV
 * Docker
 
-## Development
-* Base Project DDEV DFG-Viewer https://github.com/slub/ddev-dfgviewer
-  * Branch TYPO3 11 and TYPO3 12 https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments
-  * Documentation https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments?tab=readme-ov-file#ddev-for-dfg-viewer
-* DFG-Viewer Development https://github.com/slub/dfg-viewer/blob/master/DEVELOPMENT.md
-
 ## Repositories
 
 ### TYPO3 Extensions 
@@ -19,6 +13,12 @@
  * Documentation https://kitodo.github.io/kitodo-presentation/
    * Embedded 3D Viewer https://kitodo.github.io/kitodo-presentation/Developers/Embedded3DViewer.html 
 * SLUB Digital Collections https://github.com/slub/slub_digitalcollections
+
+## Development
+* Base Project DDEV DFG-Viewer https://github.com/slub/ddev-dfgviewer
+  * Branch TYPO3 11 and TYPO3 12 https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments
+  * Documentation https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments?tab=readme-ov-file#ddev-for-dfg-viewer
+* DFG-Viewer Development https://github.com/slub/dfg-viewer/blob/master/DEVELOPMENT.md
 
 ### Integrations
 * 3D viewer integrations for Kitodo.Presentation or DFG-Viewer https://github.com/slub/dlf-3d-viewers
