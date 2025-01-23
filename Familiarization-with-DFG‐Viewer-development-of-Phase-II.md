@@ -1,8 +1,3 @@
-## DFG-Viewer
-* Website https://dfg-viewer.de/
- * Metadata Profiles https://dfg-viewer.de/metadaten
- * METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf
-
 ## Technologies
 * TYPO3
 * Composer
@@ -46,4 +41,6 @@
 * Validation base functionalities already merged into Kitodo.Presentation
   * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html
 * METS Application profile validation is specific for the DFG-Viewer -> PR METS application profile validation https://github.com/slub/dfg-viewer/pull/335
+  * Metadata Profiles https://dfg-viewer.de/metadaten
+  * METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf
 * Currently frontend component in development which visualize validation results in DFG-Viewer frontent
