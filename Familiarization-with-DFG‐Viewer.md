@@ -1,10 +1,19 @@
 ## DFG-Viewer
+* Website https://dfg-viewer.de/
+ * Metadata Profiles https://dfg-viewer.de/metadaten
+ * METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf
 
-Website https://dfg-viewer.de/
-Metadata Profiles https://dfg-viewer.de/metadaten
-METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf
+## Technologies
+* TYPO3
+* Composer
+* DDEV
+* Docker
 
 ## Development
+* Base Project DDEV DFG-Viewer https://github.com/slub/ddev-dfgviewer
+  * Branch TYPO3 11 and TYPO3 12 https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments
+  * Documentation https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments?tab=readme-ov-file#ddev-for-dfg-viewer
+* DFG-Viewer Development https://github.com/slub/dfg-viewer/blob/master/DEVELOPMENT.md
 
 ## Repositories
 
@@ -13,6 +22,7 @@ METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-A
  * Documentation https://slub.github.io/dfg-viewer/
 * Kitodo.Presentation https://github.com/kitodo/kitodo-presentation 
  * Documentation https://kitodo.github.io/kitodo-presentation/
+   * Embedded 3D Viewer https://kitodo.github.io/kitodo-presentation/Developers/Embedded3DViewer.html 
 * SLUB Digital Collections https://github.com/slub/slub_digitalcollections
 
 ### Integrations
@@ -32,3 +42,8 @@ METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-A
 * Documentation https://github.com/markusweigelt/dfg-viewer/tree/docker/Docker
   * Usage of 3D viewer integrations https://github.com/markusweigelt/dfg-viewer/tree/docker/Docker#usage-of-3d-viewer-integrations -> Workflow of test system does the same https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml#L39-L49
 
+## Validation
+* Validation base functionalities already merged into Kitodo.Presentation
+  * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html
+* METS Application profile validation is specific for the DFG-Viewer -> PR METS application profile validation https://github.com/slub/dfg-viewer/pull/335
+* Currently frontend component in development which visualize validation results in DFG-Viewer frontent
