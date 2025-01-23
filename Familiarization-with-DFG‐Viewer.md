@@ -18,7 +18,8 @@ METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-A
 ### Integrations
 * 3D viewer integrations for Kitodo.Presentation or DFG-Viewer https://github.com/slub/dlf-3d-viewers
 
-## [dlf-3d-viewers](https://github.com/slub/dlf-3d-viewers) Test System
+## DFG 3D-Viewer test system
+* Documentation https://github.com/slub/dlf-3d-viewers?tab=readme-ov-file#dfg-3d-viewer-test-system
 * GitHub Workflow https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml
   * Atm run Docker image of repository https://github.com/markusweigelt/dfg-viewer/pkgs/container/dfg-viewer
   * PR needs to be merged https://github.com/slub/dfg-viewer/pull/323 -> adjustment on workflow needed to use that image
