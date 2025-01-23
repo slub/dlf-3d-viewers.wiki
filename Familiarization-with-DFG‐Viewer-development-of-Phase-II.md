@@ -8,10 +8,10 @@
 
 ### TYPO3 Extensions 
 * DFG-Viewer https://github.com/slub/dfg-viewer
- * Documentation https://slub.github.io/dfg-viewer/
+  * Documentation https://slub.github.io/dfg-viewer/
 * Kitodo.Presentation https://github.com/kitodo/kitodo-presentation 
- * Documentation https://kitodo.github.io/kitodo-presentation/
-   * Embedded 3D Viewer https://kitodo.github.io/kitodo-presentation/Developers/Embedded3DViewer.html 
+  * Documentation https://kitodo.github.io/kitodo-presentation/
+    * Embedded 3D Viewer https://kitodo.github.io/kitodo-presentation/Developers/Embedded3DViewer.html 
 * SLUB Digital Collections https://github.com/slub/slub_digitalcollections
 
 ## Development
