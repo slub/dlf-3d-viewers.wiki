@@ -30,14 +30,6 @@
 * Implementation and Documentation https://github.com/slub/dfg-viewer/tree/master/Docker
   * Usage of 3D viewer integrations https://github.com/slub/dfg-viewer/tree/master/Docker#usage-of-3d-viewer-integrations -> Workflow of test system does the same https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml#L39-L49
 
-## DFG 3D-Viewer test system
-* Documentation https://github.com/slub/dlf-3d-viewers?tab=readme-ov-file#dfg-3d-viewer-test-system
-* GitHub Workflow https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml
-  * Atm run Docker image of repository https://github.com/markusweigelt/dfg-viewer/pkgs/container/dfg-viewer
-  * PR needs to be merged https://github.com/slub/dfg-viewer/pull/323 -> adjustment on workflow needed to use that image
-* Reverse Proxy https://ngrok.com/ -> Currently private account is used so changing the ngrok auth token is needed prospective
-![image](https://github.com/user-attachments/assets/e396ccdc-7ef2-40a6-a435-349277c1ad2b)
-
 ## Validation
 * Validation base functionalities already merged into Kitodo.Presentation
   * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html
@@ -45,3 +37,19 @@
   * Metadata Profiles https://dfg-viewer.de/metadaten
   * METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf
 * Currently frontend component in development which visualize validation results in DFG-Viewer frontent
+
+
+## Testsystem
+
+Currently, we mainly work with 3dtest.dfg-viewer.de which is managed by the SLUB and is located behind their VPN.
+
+> **Note:** Appropriate approvals, permissions, and access rights are required here.
+
+### On demand DFG-Viewer test system (legacy)
+
+Before this test system existed, we worked with an on-demand test system that ran in a GitHub Runner and was made available online via a reverse proxy.
+
+* Documentation https://github.com/slub/dlf-3d-viewers?tab=readme-ov-file#dfg-3d-viewer-test-system
+* GitHub Workflow https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml
+* Reverse Proxy https://ngrok.com/ -> Currently private account is used so changing the ngrok auth token is needed prospective
+![image](https://github.com/user-attachments/assets/e396ccdc-7ef2-40a6-a435-349277c1ad2b)
