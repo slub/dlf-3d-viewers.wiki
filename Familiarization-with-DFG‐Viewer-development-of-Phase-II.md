@@ -1,25 +1,3 @@
-## Technologies
-* TYPO3
-* Composer
-* DDEV
-* Docker
-
-## Repositories
-
-### TYPO3 Extensions 
-* DFG-Viewer https://github.com/slub/dfg-viewer
-  * Documentation https://slub.github.io/dfg-viewer/
-* Kitodo.Presentation https://github.com/kitodo/kitodo-presentation 
-  * Documentation https://kitodo.github.io/kitodo-presentation/
-    * Embedded 3D Viewer https://kitodo.github.io/kitodo-presentation/Developers/Embedded3DViewer.html 
-* SLUB Digital Collections https://github.com/slub/slub_digitalcollections
-
-## Development
-* Base Project DDEV DFG-Viewer https://github.com/slub/ddev-dfgviewer
-  * Branch TYPO3 11 and TYPO3 12 https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments
-  * Documentation https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments?tab=readme-ov-file#ddev-for-dfg-viewer
-* DFG-Viewer Development https://github.com/slub/dfg-viewer/blob/master/DEVELOPMENT.md
-
 ## Working packages
 ### Embedded 3D Viewer (AP 1-4: Evaluation und Integration weiterer Viewer-Architekturen)
 
@@ -76,7 +54,31 @@
 
 * Testing the validation form and the DOMDocumentValidation https://3dtest.dfg-viewer.de/validator
 
-## Testsystem
+## Development
+
+### Technologies
+* TYPO3
+* Composer
+* DDEV
+* Docker
+
+### Repositories
+
+#### TYPO3 Extensions 
+* DFG-Viewer https://github.com/slub/dfg-viewer
+  * Documentation https://slub.github.io/dfg-viewer/
+* Kitodo.Presentation https://github.com/kitodo/kitodo-presentation 
+  * Documentation https://kitodo.github.io/kitodo-presentation/
+    * Embedded 3D Viewer https://kitodo.github.io/kitodo-presentation/Developers/Embedded3DViewer.html 
+* SLUB Digital Collections https://github.com/slub/slub_digitalcollections
+
+#### DFG-Viewer DDEV
+* Base Project DDEV DFG-Viewer https://github.com/slub/ddev-dfgviewer
+  * Branch TYPO3 11 and TYPO3 12 https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments
+  * Documentation https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments?tab=readme-ov-file#ddev-for-dfg-viewer
+* DFG-Viewer Development https://github.com/slub/dfg-viewer/blob/master/DEVELOPMENT.md
+
+## Testsystems
 
 Currently, we mainly work with 3dtest.dfg-viewer.de which is managed by the SLUB and is located behind their VPN.
 
@@ -90,3 +92,5 @@ Before this test system existed, we worked with an on-demand test system that ra
 * GitHub Workflow https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml
 * Reverse Proxy https://ngrok.com/ -> Currently private account is used so changing the ngrok auth token under "Secrets and variables" is needed prospective
 ![image](https://github.com/user-attachments/assets/e396ccdc-7ef2-40a6-a435-349277c1ad2b)
+
+
