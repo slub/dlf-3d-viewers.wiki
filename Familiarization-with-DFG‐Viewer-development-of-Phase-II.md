@@ -25,7 +25,7 @@
 
 ## Dockerization of DFG Viewer
 * GitHub workflow https://github.com/slub/dfg-viewer/blob/master/.github/workflows/build-test-publish.yml to build image after something is pushed into the master branch, tiny test of image, provide image to GitHub Container Repository https://github.com/slub/dfg-viewer/pkgs/container/dfg-viewer
-<img width="1319" height="162" alt="image" src="https://github.com/user-attachments/assets/43064eb5-7b58-42fb-b0f7-050e03a446c6" />
+<img width="1319" alt="image" src="https://github.com/user-attachments/assets/43064eb5-7b58-42fb-b0f7-050e03a446c6" />
 * Implementation and Documentation https://github.com/slub/dfg-viewer/tree/master/Docker
   * Usage of 3D viewer integrations https://github.com/slub/dfg-viewer/tree/master/Docker#usage-of-3d-viewer-integrations -> Workflow of test system does the same https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml#L39-L49
 
