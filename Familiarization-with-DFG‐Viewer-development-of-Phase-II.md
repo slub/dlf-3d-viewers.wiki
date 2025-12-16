@@ -31,7 +31,7 @@
   * Usage of 3D viewer integrations https://github.com/slub/dfg-viewer/tree/master/Docker#usage-of-3d-viewer-integrations -> Workflow of test system does the same https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml#L39-L49
 
 ## Validation
-* Validation base functionalities you will find in the [Kitodo.Presentation extension](https://github.com/kitodo/kitodo-presentation)
+* Main Validation functionalities you will find in the [Kitodo.Presentation extension](https://github.com/kitodo/kitodo-presentation)
   * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html
   * Validation classes https://github.com/kitodo/kitodo-presentation/tree/main/Classes/Validation
     * Tests https://github.com/kitodo/kitodo-presentation/tree/main/Tests/Unit/Validation
@@ -41,11 +41,19 @@
   * ValidationForm plugin https://kitodo.github.io/kitodo-presentation/Plugins/Index.html#validation-form
     * Implementation beside the small template to render the form and the css (using less located in DFG-Viewer extension) is the JavaScript code https://github.com/kitodo/kitodo-presentation/blob/main/Resources/Public/JavaScript/ValidationForm/ValidationForm.js
 
-* Configuration and the DFG-Viewer specific implementations you will find in the [DFG-Viewer extension](https://github.com/slub/dfg-viewer)
+* Typoscript configuration and the DFG-Viewer specific implementations/validators you will find in the [DFG-Viewer extension](https://github.com/slub/dfg-viewer)
   * Configuration of DOMDocumentValidation for the DFG-Viewer in settings of `dlf` Plugin using the TypoScript https://github.com/slub/dfg-viewer/blob/master/Configuration/TypoScript/Plugins/kitodo.typoscript   
-  * DFG-Viewer specific implementations 
+  * DFG-Viewer specific implementations/validators
     * Validation classes https://github.com/slub/dfg-viewer/tree/master/Classes/Validation
+      * METS Application Profile 
+        * Unreleased document for METS Application Profile 2.4 https://3dtest.dfg-viewer.de/fileadmin/groups/dfgviewer/METS_application_profile_2.4.pdf
+        * Validation implementation https://github.com/slub/dfg-viewer/tree/master/Classes/Validation/Mets
+      * MODS Application Profile
+        * Unreleased document for MODS Application Profile 2.4 https://3dtest.dfg-viewer.de/fileadmin/groups/dfgviewer/MODS_application_profile_2.4.pdf      
+        * Validation implementation https://github.com/slub/dfg-viewer/tree/master/Classes/Validation/Mods
     * Tests of validation classes https://github.com/slub/dfg-viewer/tree/master/Tests/Unit/Validation
+
+* Testing the validation form and the DOMDocumentValidation https://3dtest.dfg-viewer.de/validator
 
 ## Testsystem
 
