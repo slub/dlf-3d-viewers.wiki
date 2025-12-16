@@ -20,11 +20,12 @@
   * Documentation https://github.com/slub/ddev-dfgviewer/tree/update-and-adjustments?tab=readme-ov-file#ddev-for-dfg-viewer
 * DFG-Viewer Development https://github.com/slub/dfg-viewer/blob/master/DEVELOPMENT.md
 
-## Embedded 3D Viewer (AP 1-4: Evaluation und Integration weiterer Viewer-Architekturen)
+## Working packages
+### Embedded 3D Viewer (AP 1-4: Evaluation und Integration weiterer Viewer-Architekturen)
 
 * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Embedded3DViewer.html
 
-### Kitodo.Presentation implementation
+#### Kitodo.Presentation implementation
 * Controller for Plugin tx_dlf_embedded3dviewer https://github.com/kitodo/kitodo-presentation/blob/main/Classes/Controller/Embedded3dViewerController.php
   * Extracts the model format from mime type of model file
   * Build url (optional with model format parameter) for middleware Embedded3dViewer and provide the iframe with the URL as src attribute
@@ -37,20 +38,20 @@
  * Replace placeholders in loaded HTML file of viewer 
  * Render HTML file of viewer integration or error response with suitable message when something went wrong 
 
-### DFG-Viewer implementation
+#### DFG-Viewer implementation
  * Styling of tx_dlf_embedded3dviewer plugin
 
-### Integrations
+#### Integrations
 * 13 (+1 simple three.js example) Viewer integrations https://github.com/slub/dlf-3d-viewers
 
-## Dockerization of DFG Viewer (AP 2-1: Bereitstellung DFG-Viewer als nachnutzbare Appliance)
+### Dockerization of DFG Viewer (AP 2-1: Bereitstellung DFG-Viewer als nachnutzbare Appliance)
 * GitHub workflow https://github.com/slub/dfg-viewer/blob/master/.github/workflows/build-test-publish.yml to build image after something is pushed into the master branch, tiny test of image, provide image to GitHub Container Repository https://github.com/slub/dfg-viewer/pkgs/container/dfg-viewer
 <img width="1319" alt="image" src="https://github.com/user-attachments/assets/43064eb5-7b58-42fb-b0f7-050e03a446c6" />
 
 * Implementation and Documentation https://github.com/slub/dfg-viewer/tree/master/Docker
   * Usage of 3D viewer integrations https://github.com/slub/dfg-viewer/tree/master/Docker#usage-of-3d-viewer-integrations -> Workflow of test system does the same https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml#L39-L49
 
-## Validation (AP 1-3: Entwicklung eines Validators für die Anwendungsprofile)
+### Validation (AP 1-3: Entwicklung eines Validators für die Anwendungsprofile)
 * Main Validation functionalities you will find in the [Kitodo.Presentation extension](https://github.com/kitodo/kitodo-presentation)
   * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html
   * Validation classes https://github.com/kitodo/kitodo-presentation/tree/main/Classes/Validation
