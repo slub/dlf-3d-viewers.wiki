@@ -31,8 +31,19 @@
   * Usage of 3D viewer integrations https://github.com/slub/dfg-viewer/tree/master/Docker#usage-of-3d-viewer-integrations -> Workflow of test system does the same https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml#L39-L49
 
 ## Validation
-* Validation base functionalities already merged into Kitodo.Presentation
+* Validation base functionalities you will find in the [Kitodo.Presentation extension](https://github.com/kitodo/kitodo-presentation)
   * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html
+  * Validation classes https://github.com/kitodo/kitodo-presentation/tree/main/Classes/Validation
+    * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html#validators
+  * DOMDocumentValidation Middleware https://github.com/kitodo/kitodo-presentation/blob/main/Classes/Middleware/DOMDocumentValidation.php
+    * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html#domdocumentvalidation-middleware
+
+* Configuration, usage and additional implementation you will find in the [DFG-Viewer extension](https://github.com/slub/dfg-viewer)
+  * Validation classes https://github.com/slub/dfg-viewer/tree/master/Classes/Validation
+  * Tests of validation classes https://github.com/slub/dfg-viewer/tree/master/Tests/Unit/Validation
+  * Configuration of DOMDocumentValidation for the DFG-Viewer in settings of `dlf` Plugin using the TypoScript https://github.com/slub/dfg-viewer/blob/master/Configuration/TypoScript/Plugins/kitodo.typoscript 
+
+
 * METS Application profile validation is specific for the DFG-Viewer -> PR METS application profile validation https://github.com/slub/dfg-viewer/pull/335
   * Metadata Profiles https://dfg-viewer.de/metadaten
   * METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf
@@ -51,5 +62,5 @@ Before this test system existed, we worked with an on-demand test system that ra
 
 * Documentation https://github.com/slub/dlf-3d-viewers?tab=readme-ov-file#dfg-3d-viewer-test-system
 * GitHub Workflow https://github.com/slub/dlf-3d-viewers/blob/main/.github/workflows/run-testsystem.yml
-* Reverse Proxy https://ngrok.com/ -> Currently private account is used so changing the ngrok auth token is needed prospective
+* Reverse Proxy https://ngrok.com/ -> Currently private account is used so changing the ngrok auth token under "Secrets and variables" is needed prospective
 ![image](https://github.com/user-attachments/assets/e396ccdc-7ef2-40a6-a435-349277c1ad2b)
