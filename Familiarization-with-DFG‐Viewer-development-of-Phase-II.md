@@ -34,21 +34,18 @@
 * Validation base functionalities you will find in the [Kitodo.Presentation extension](https://github.com/kitodo/kitodo-presentation)
   * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html
   * Validation classes https://github.com/kitodo/kitodo-presentation/tree/main/Classes/Validation
+    * Tests https://github.com/kitodo/kitodo-presentation/tree/main/Tests/Unit/Validation
     * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html#validators
   * DOMDocumentValidation Middleware https://github.com/kitodo/kitodo-presentation/blob/main/Classes/Middleware/DOMDocumentValidation.php
     * Documentation https://kitodo.github.io/kitodo-presentation/Developers/Validation.html#domdocumentvalidation-middleware
+  * ValidationForm plugin https://kitodo.github.io/kitodo-presentation/Plugins/Index.html#validation-form
+    * Implementation beside the small template to render the form and the css (using less located in DFG-Viewer extension) is the JavaScript code https://github.com/kitodo/kitodo-presentation/blob/main/Resources/Public/JavaScript/ValidationForm/ValidationForm.js
 
-* Configuration, usage and additional implementation you will find in the [DFG-Viewer extension](https://github.com/slub/dfg-viewer)
-  * Validation classes https://github.com/slub/dfg-viewer/tree/master/Classes/Validation
-  * Tests of validation classes https://github.com/slub/dfg-viewer/tree/master/Tests/Unit/Validation
-  * Configuration of DOMDocumentValidation for the DFG-Viewer in settings of `dlf` Plugin using the TypoScript https://github.com/slub/dfg-viewer/blob/master/Configuration/TypoScript/Plugins/kitodo.typoscript 
-
-
-* METS Application profile validation is specific for the DFG-Viewer -> PR METS application profile validation https://github.com/slub/dfg-viewer/pull/335
-  * Metadata Profiles https://dfg-viewer.de/metadaten
-  * METS-application profile https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf
-* Currently frontend component in development which visualize validation results in DFG-Viewer frontent
-
+* Configuration and the DFG-Viewer specific implementations you will find in the [DFG-Viewer extension](https://github.com/slub/dfg-viewer)
+  * Configuration of DOMDocumentValidation for the DFG-Viewer in settings of `dlf` Plugin using the TypoScript https://github.com/slub/dfg-viewer/blob/master/Configuration/TypoScript/Plugins/kitodo.typoscript   
+  * DFG-Viewer specific implementations 
+    * Validation classes https://github.com/slub/dfg-viewer/tree/master/Classes/Validation
+    * Tests of validation classes https://github.com/slub/dfg-viewer/tree/master/Tests/Unit/Validation
 
 ## Testsystem
 
